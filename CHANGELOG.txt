@@ -1,0 +1,19 @@
+Meskerd - Changelog
+
+Version 2.1.1
+- Heading structure tidied for accessibility and search.
+
+Version 2.1
+- Clearer code comments in the template files.
+
+Version 2.0
+- New "Light Table" design: a cool light-box page, big condensed headline, framed prints with label strips.
+- Magnifying loupe on every photo: hover or touch to look closer.
+- Intro, Work, Contact and Elements open as trays that slide out from the right (hash links, Esc and outside click still close them).
+- Top tab bar keeps the original four sections.
+- New: a Project tray that opens from every Work card, and a 404 page.
+- HTML email template: contact auto-reply.
+- Working contact and project enquiry forms with labels, validation and a success state.
+- Upgraded to Bootstrap 5 and Font Awesome 6; jQuery removed, one dependency-free main.js.
+- Fonts (Staatliches, Sono) are self-hosted: no external requests.
+- Real placeholder copy replaces the lorem ipsum.
